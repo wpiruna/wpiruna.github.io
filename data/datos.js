@@ -70,31 +70,31 @@ window.DATOS = {
    * PLANTILLA Y ESTADÍSTICAS — se copian de Clupik después de cada partido.
    *   pj partidos jugados · goles · penMarcados · penFallados · penCometidos
    *   rojas (tarjetas rojas)
-   * Las manzanadas se calculan solas: roja = 5, penalti fallado = 2, penalti cometido = 1.
+   * Las manzanadas se calculan solas: roja = 5, penalti fallado = 2, penalti cometido = 1, penalti marcado = −1.
    * manzanadasExtra (opcional): manzanadas que no salen en el acta y pone el vestuario.
    * Cara de cada jugador: img/plantilla/<id>.svg (cabezones de los Iruña Toons).
    */
   plantilla: [
-    { id: "larry",    apodo: "Larry",    portero: true, pj: 5, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
+    { id: "larry",    apodo: "Larry",    portero: true, pj: 6, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0 },
     { id: "angel",    apodo: "Ángel",    pj: 7, goles: 6, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 1, manzanadasExtra: 1 },
-    { id: "beor",     apodo: "Beor",     pj: 7, goles: 7, penMarcados: 0, penFallados: 0, penCometidos: 3, rojas: 0 },
-    { id: "juli2",    apodo: "Juli II",  pj: 3, goles: 7, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
-    { id: "aritz",    apodo: "Aritz",    pj: 2, goles: 2, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
-    { id: "iker",     apodo: "Iker",     pj: 7, goles: 7, penMarcados: 3, penFallados: 0, penCometidos: 1, rojas: 0 },
-    { id: "tainta",   apodo: "Tainta",   pj: 6, goles: 11, penMarcados: 0, penFallados: 1, penCometidos: 2, rojas: 0, manzanadasExtra: 1 },
-    { id: "iglesias", apodo: "Iglesias", pj: 6, goles: 8, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
-    { id: "eguilaz",  apodo: "Eguilaz",  pj: 3, goles: 4, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 1 },
-    { id: "julen",    apodo: "Julen",    pj: 5, goles: 21, penMarcados: 1, penFallados: 1, penCometidos: 1, rojas: 0, manzanadasExtra: 2 },
+    { id: "beor",     apodo: "Beor",     pj: 8, goles: 9, penMarcados: 0, penFallados: 0, penCometidos: 4, rojas: 0 },
+    { id: "juli2",    apodo: "Juli II",  pj: 4, goles: 8, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
+    { id: "aritz",    apodo: "Aritz",    pj: 3, goles: 2, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0 },
+    { id: "iker",     apodo: "Iker",     pj: 8, goles: 8, penMarcados: 3, penFallados: 0, penCometidos: 1, rojas: 0, manzanadasExtra: 1 },
+    { id: "tainta",   apodo: "Tainta",   pj: 7, goles: 14, penMarcados: 0, penFallados: 2, penCometidos: 2, rojas: 0, manzanadasExtra: 1 },
+    { id: "iglesias", apodo: "Iglesias", pj: 7, goles: 10, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
+    { id: "eguilaz",  apodo: "Eguilaz",  pj: 4, goles: 8, penMarcados: 1, penFallados: 0, penCometidos: 0, rojas: 1 },
+    { id: "julen",    apodo: "Julen",    pj: 6, goles: 26, penMarcados: 2, penFallados: 1, penCometidos: 1, rojas: 0, manzanadasExtra: 3 },
     { id: "reclu",    apodo: "Reclu",    pj: 4, goles: 1, penMarcados: 1, penFallados: 0, penCometidos: 0, rojas: 0, manzanadasExtra: 1 },
-    { id: "rafa",     apodo: "Rafa",     pj: 6, goles: 3, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0, manzanadasExtra: 2 },
-    { id: "juli1",    apodo: "Juli I",   pj: 6, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0, manzanadasExtra: 3 },
+    { id: "rafa",     apodo: "Rafa",     pj: 7, goles: 4, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0, manzanadasExtra: 2 },
+    { id: "juli1",    apodo: "Juli I",   pj: 7, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0, manzanadasExtra: 3 },
     { id: "bartu",    apodo: "Bartu",    pj: 1, goles: 1, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
     { id: "labairu",  apodo: "Labairu",  pj: 6, goles: 7, penMarcados: 0, penFallados: 0, penCometidos: 2, rojas: 0 },
-    { id: "borja",    apodo: "Borja",    pj: 6, goles: 10, penMarcados: 1, penFallados: 0, penCometidos: 6, rojas: 0 },
+    { id: "borja",    apodo: "Borja",    pj: 7, goles: 13, penMarcados: 1, penFallados: 0, penCometidos: 6, rojas: 0 },
     { id: "murua",    apodo: "Murua",    pj: 5, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 2, rojas: 0, manzanadasExtra: 1 },
     { id: "txema",    apodo: "Txema",    pj: 0, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
     { id: "echandi",  apodo: "Echandi",  pj: 4, goles: 2, penMarcados: 1, penFallados: 0, penCometidos: 0, rojas: 0 },
-    { id: "olabe",    apodo: "Olabe",    pj: 3, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0, manzanadasExtra: 2 }
+    { id: "olabe",    apodo: "Olabe",    pj: 4, goles: 1, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0, manzanadasExtra: 3 }
   ],
 
   piscinas: {
@@ -187,7 +187,18 @@ window.DATOS = {
       cronica: { titulo: "Larry, estelar en Askartza: 12-3 y a por Lauro",
                  texto: "Domingo, 10:30 de la mañana, y enfrente el Askartza B: joven, rápido y con dos victorias en el bolsillo. El Iruña llegaba con la enfermería llena y el banquillo corto, sin Juli II, Julen ni Aritz, con Rafa tocado del hombro e Iglesias de la espalda. Y aun así el primero en celebrar fue Beor, que a los 32 segundos ya había puesto el 0-1. Ese ratito de liderato no nos lo quita nadie.\n\nDuró lo que duró. Askartza le dio la vuelta en el último minuto y medio del primer cuarto (3-1) y a partir de ahí impuso piernas y ritmo: ocho goles seguidos hasta el 8-1 del tercer cuarto, cuando Eguilaz cortó la sangría con el 8-2. Desde ese momento el partido fue suyo, y no hay que darle más vueltas.\n\nLo que sí hay que contar es lo de Larry. Askartza tiró seis penaltis y marcó uno. Jugó siete superioridades y marcó una. Y por en medio, un uno contra uno tras otro que Larry fue sacando con una mano, con la otra y con lo que hiciera falta. Sin él, el marcador habría sido de otro deporte. En el último cuarto se le salió un dedo y tuvo que dejar el agua; entró Iglesias, con su espalda dolorida y el gorro 13, a defender la portería. Eso es tener equipo.\n\nEl resto del parte: estreno de Echandi con el Iruña, expulsión de bautismo incluida, y una mañana completita de Tainta, que falló un penalti, cometió otro y marcó el 12-3 quince segundos después del tiempo muerto de Miriam. Con eso y los tres penaltis que cometió Borja, los dos se reparten el liderato del Manzano del año. El vestuario, además, le apunta una manzanada a Reclu por fallar una clarísima de esas que no se fallan. Y ahora, hielo para el dedo de Larry, paciencia para la espalda de Iglesias y la mirada en Loiu: a las tres toca Lauro, y ese es el partido que de verdad había que ganar hoy.\n\nÚltima hora: buenas noticias desde la enfermería. Lo de Larry no es rotura, solo se le salió la falange del meñique. Ya está mejor y pronto lo tendremos de vuelta bajo los palos." },
       cartel: { foto: "img/carteles/j06.jpg", encuadre: "25% 50%" } },
-    { id: "p07", fecha: "2026-11-21", hora: "18:00", local: "iruna",    visitante: "larraina", piscina: "UPNA", resultado: null,
+    { id: "p07", fecha: "2026-11-21", hora: "18:00", local: "iruna",    visitante: "larraina", piscina: "UPNA",
+      resultado: { local: 23, visitante: 7 },
+      parciales: [[5,1],[8,2],[4,3],[6,1]],
+      goleadores: [
+        { nombre: "Julen", goles: 5 }, { nombre: "Eguilaz", goles: 4 }, { nombre: "Borja", goles: 3 },
+        { nombre: "Tainta", goles: 3 }, { nombre: "Beor", goles: 2 }, { nombre: "Iglesias", goles: 2 },
+        { nombre: "Juli II", goles: 1 }, { nombre: "Iker", goles: 1 }, { nombre: "Rafa", goles: 1 },
+        { nombre: "Olabe", goles: 1 }
+      ],
+      stats: "https://clupik.pro/es/tournament/1343463/match/145658090/results",
+      cronica: { titulo: "Iruña 23, Larraina 7: derbi engrasado y manzanas de postre",
+                 texto: "Sábado, 18:00, UPNA. Derbi contra el Larraina y un Iruña que ya llega engrasado: tanto, que el partido se decidió antes de que a muchos en la grada les diera tiempo a sentarse. Julen abrió con un penalti a los dos minutos, Juli II hizo el 2-0, Eguilaz y otra vez Julen pusieron el 4-0, y Eguilaz cerró el 5-0. El Larraina estrenó su cuenta a siete segundos de la bocina del primer cuarto, de penalti. Fue casi un detalle de cortesía.\n\nEl segundo cuarto fue un monólogo: 8-2. Marcaron Tainta, Borja, Julen, Beor y Juan Olabe, que se estrenó como goleador con el 10-3. Después, Julen, Eguilaz y otra vez Julen, que firmó el 13-3 a un segundo del descanso, por si alguien pensaba irse al bar antes de tiempo.\n\nLa segunda parte sirvió para repartir minutos y goles. Iglesias metió dos, Tainta y Borja dejaron el 17-6 del tercer cuarto, y en el último cuarto llovió: Eguilaz de penalti, Rafa, Beor, Borja y Tainta. Y el 23-7, a diez segundos del final, lo marcó Iker. El mismo Iker que esta tarde se presentó con toda la puntualidad del mundo… en la piscina del Larraina. Jugábamos en casa, en la UPNA. Llegó, eso sí, a tiempo de cerrar la cuenta.\n\nLos números son de los que se enmarcan. Marcaron diez jugadores distintos: Julen 5, Eguilaz 4, Borja 3, Tainta 3, Beor 2, Iglesias 2, y Juli II, Iker, Rafa y Olabe uno cada uno. Julen ya lleva 26 en seis partidos. Atrás, el Larraina solo hizo cuatro goles en juego en 32 minutos; los otros tres fueron de penalti. Sacó una de sus seis superioridades, y Mateo Soler, que llegaba con 20 goles en cuatro partidos, se quedó en tres. Lo del informe del rival, esta vez, salió de cine. Y Ángel, retratado.\n\nPero esto es el Iruña, y ni ganando de dieciséis cierra el Manzano. Tainta falló un penalti (dos manzanas) y Larry, Beor y Aritz cometieron uno cada uno. Juli I vio el final desde el banquillo tras tres exclusiones. El vestuario, además, reparte extras: una para Iker, por el GPS; otra para Juan Olabe, por no sacarse una falta que estaba pidiendo a gritos; y una para Julen, por insistencia de Iglesias y de Tainta, que no pararon hasta que se la apuntaron: se quedó solo delante del portero, amagó una vez, amagó dos… hasta ocho, la perdió, y el Larraina nos la metió a la contra. Parece que en este equipo los amagos se contagian. Que Tainta, con un penalti fallado esta misma tarde, ande repartiendo manzanas a los demás tiene su mérito.\n\nY novedad en el reglamento del Manzano: desde hoy, cada penalti marcado resta una manzana. Hasta ahora el fallado costaba dos y el marcado no daba nada, y eso era mucho castigo para los valientes que cogen el balón en los cinco metros. La norma vale para toda la temporada, así que la tabla se recalcula entera. Hoy Julen y Eguilaz ya se descuentan uno cada uno. Iker, con sus tres penaltis dentro, se queda en −1, igual que Echandi: los primeros con manzanas en negativo, el Manzano les debe una. Y Tainta, que de penaltis marcados no anda sobrado, no rasca nada y sigue líder del Manzano del año con 7, por delante de Ángel (6) y Borja (5). El Manzano no entiende de goleadas.\n\nCon esta victoria llegamos a 15 puntos y nos quedamos en el grupo de arriba, empatados con Donosti y Leioa. Y precisamente el Donosti, que hoy le ha ganado al Askartza, es el siguiente: domingo 13 de diciembre, a las 11:00 en la UPNA. En la UPNA, Iker. En la UPNA." },
       cartel: { foto: "img/carteles/j06.jpg", encuadre: "25% 50%", lema: "El derbi\nse queda en casa" },
       convocatoria: "img/convocatorias/j07-larraina.jpg" },
     { id: "p08", fecha: "2027-02-13", hora: "13:25", local: "leioa",    visitante: "iruna",    piscina: "Sakoneta Kiroldegia", resultado: null },
@@ -285,7 +296,7 @@ window.DATOS = {
     { n: 7, fecha: "2026-11-21", partidos: [
       { local: "sestao",  visitante: "lautada", lugar: "Polideportivo Las Llanas", hora: "20:15", resultado: null },
       { id: "p07" },
-      { local: "lauro",   visitante: "cdb",     lugar: "Behekosoloa Kiroldegia", hora: "18:20", resultado: null },
+      { local: "lauro",   visitante: "cdb",     lugar: "Behekosoloa Kiroldegia", hora: "18:20", resultado: { local: 11, visitante: 10 } },
       { local: "leioa",   visitante: "urgara",  lugar: "Sakoneta Kiroldegia", hora: "13:25", resultado: { local: 22, visitante: 8 } },
       { local: "urbatb",  visitante: "np",      lugar: "Orbea Kiroldegia", fecha: "2026-11-20", hora: "21:15", resultado: { local: 9, visitante: 21 } },
       { local: "donosti", visitante: "askartza", lugar: "Altza Kiroldegia", hora: "14:45", resultado: { local: 12, visitante: 9 } }
@@ -423,13 +434,13 @@ window.DATOS = {
       { equipo: "askartza", pj: 7, g: 6, e: 0, p: 1, gf: 100, gc: 51, pts: 18 },
       { equipo: "urbatb",   pj: 7, g: 6, e: 0, p: 1, gf: 87, gc: 63, pts: 18 },
       { equipo: "donosti",  pj: 7, g: 5, e: 0, p: 2, gf: 90, gc: 57, pts: 15 },
+      { equipo: "iruna",    pj: 8, g: 5, e: 0, p: 3, gf: 120, gc: 96, pts: 15 },
       { equipo: "leioa",    pj: 8, g: 5, e: 0, p: 3, gf: 128, gc: 106, pts: 15 },
-      { equipo: "iruna",    pj: 7, g: 4, e: 0, p: 3, gf: 97, gc: 89, pts: 12 },
       { equipo: "sestao",   pj: 6, g: 3, e: 0, p: 3, gf: 86, gc: 66, pts: 9 },
-      { equipo: "larraina", pj: 6, g: 3, e: 0, p: 3, gf: 70, gc: 83, pts: 9 },
-      { equipo: "lauro",    pj: 6, g: 2, e: 0, p: 4, gf: 68, gc: 76, pts: 6 },
+      { equipo: "lauro",    pj: 7, g: 3, e: 0, p: 4, gf: 79, gc: 86, pts: 9 },
+      { equipo: "larraina", pj: 7, g: 3, e: 0, p: 4, gf: 77, gc: 106, pts: 9 },
       { equipo: "lautada",  pj: 6, g: 0, e: 0, p: 6, gf: 43, gc: 95, pts: 0 },
-      { equipo: "cdb",      pj: 6, g: 0, e: 0, p: 6, gf: 50, gc: 107, pts: 0 },
+      { equipo: "cdb",      pj: 7, g: 0, e: 0, p: 7, gf: 60, gc: 118, pts: 0 },
       { equipo: "urgara",   pj: 7, g: 0, e: 0, p: 7, gf: 54, gc: 142, pts: 0 }
     ]
   }
