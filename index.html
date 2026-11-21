@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=20261121-2">
+  <link rel="stylesheet" href="css/styles.css?v=20261121-3">
   <style>:root { padding-top: env(safe-area-inset-top, 0px); }</style>
 </head>
 <body>
@@ -29,6 +29,7 @@
       <a href="#jornadas" data-nav="jornadas">Jornadas</a>
       <a href="#clasificacion" data-nav="clasificacion">Clasificación</a>
       <a href="#estadisticas" data-nav="estadisticas">Estadísticas</a>
+      <a href="#jugar" data-nav="jugar" class="nav-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.6 7.5h8.8a4.8 4.8 0 0 1 4.7 5.8l-.7 3.4a2.2 2.2 0 0 1-3.7 1.1L14.3 15.4H9.7l-2.4 2.4a2.2 2.2 0 0 1-3.7-1.1l-.7-3.4a4.8 4.8 0 0 1 4.7-5.8z"/><path d="M7.7 10.2v3.6M5.9 12h3.6"/><circle cx="15.6" cy="11" r="1" fill="currentColor" stroke="none"/><circle cx="17.7" cy="13.1" r="1" fill="currentColor" stroke="none"/></svg>Jugar</a>
     </nav>
     <span class="season-tag">1ª MASC · <span data-temporada-corta></span></span>
   </header>
@@ -198,6 +199,74 @@
         <dl class="squad-legend" id="squadLegend"></dl>
       </div>
     </section>
+    <!-- JUGAR: el videojuego del equipo -->
+    <section class="view" id="view-jugar" data-view="jugar" hidden>
+      <div class="wrap">
+        <div class="game-hero">
+          <a class="game-screen" href="https://wpiruna.github.io/iruna-stars/" data-jugar aria-label="Jugar a Waterpolo Iruña Stars">
+            <img src="img/juego/portada.jpg" alt="Pantalla de título de Waterpolo Iruña Stars 26-27" width="1600" height="750" loading="lazy">
+            <span class="game-screen-play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z"/></svg></span>
+          </a>
+          <div class="game-copy">
+            <p class="eyebrow">Videojuego · Temporada 26/27</p>
+            <h1 class="game-title">Waterpolo <span>Iruña Stars</span></h1>
+            <p class="game-lead">El waterpolo arcade del vestuario. Juega con la plantilla de verdad: nuestros dorsales, nuestras caras y Emilio gritando desde el banquillo.</p>
+            <a class="btn btn-play" href="https://wpiruna.github.io/iruna-stars/" data-jugar><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.6 7.5h8.8a4.8 4.8 0 0 1 4.7 5.8l-.7 3.4a2.2 2.2 0 0 1-3.7 1.1L14.3 15.4H9.7l-2.4 2.4a2.2 2.2 0 0 1-3.7-1.1l-.7-3.4a4.8 4.8 0 0 1 4.7-5.8z"/><path d="M7.7 10.2v3.6M5.9 12h3.6"/><circle cx="15.6" cy="11" r="1" fill="currentColor" stroke="none"/><circle cx="17.7" cy="13.1" r="1" fill="currentColor" stroke="none"/></svg> Jugar ahora</a>
+            <p class="game-note">Gratis, en el navegador y sin instalar nada. Mejor con el móvil en horizontal.</p>
+          </div>
+        </div>
+
+        <section aria-labelledby="adTitle">
+          <div class="block-head"><h2 id="adTitle">El anuncio</h2><span class="muted">0:19 · con sonido</span></div>
+          <figure class="ad-video">
+            <video id="adVideo" controls playsinline preload="none" poster="video/anuncio-iruna-stars.jpg" src="video/anuncio-iruna-stars.mp4"></video>
+            <figcaption>Los dos waterpolistas del anuncio no existen: los ha inventado Gemini. El gol sí es del juego.</figcaption>
+          </figure>
+        </section>
+
+        <section aria-labelledby="gameModesTitle">
+          <div class="block-head"><h2 id="gameModesTitle">Qué hay dentro</h2></div>
+          <ul class="game-features">
+            <li>
+              <span class="gf-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.8 10.5c3.2 1.4 6.6 1.4 10-.5s6.2-1.8 6.4-1.7M5.5 17.2c2.8-2.6 6.3-3.6 10.4-2.8M12 3.5c-2 3.3-2.3 6.6-.9 10s1.3 5.8.4 7"/></svg></span>
+              <strong>Amistoso</strong>
+              <span>Un partido entero contra el rival que elijas, con árbitro, exclusiones y penaltis.</span>
+            </li>
+            <li>
+              <span class="gf-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4.5" width="14" height="16" rx="2"/><path d="M9 4.5V3h6v1.5M8.5 10h7M8.5 13.5h7M8.5 17h4"/></svg></span>
+              <strong>Entrenamiento del jueves</strong>
+              <span>Ataque, contras, superioridad e inferioridad contra una defensa de verdad.</span>
+            </li>
+            <li>
+              <span class="gf-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 19V7h18v12"/><path d="M3 11h18M3 15h18M7.5 7v12M12 7v12M16.5 7v12" opacity=".45"/><path d="M1.5 19h21"/></svg></span>
+              <strong>Tanda de penaltis</strong>
+              <span>Cinco lanzamientos por equipo y, si hace falta, muerte súbita.</span>
+            </li>
+            <li>
+              <span class="gf-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.3"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.3c2.6 0 4.4 1.5 5 4.2"/></svg></span>
+              <strong>La plantilla real</strong>
+              <span>Los 19, cada uno con su dorsal, su foto y sus barras. Y Emilio pide «¡CAMBIO!» cuando alguien no puede ni con el gorro.</span>
+            </li>
+          </ul>
+          <p class="game-controls"><b>Controles:</b> el pad para nadar y pasar, <b>Habilidad</b> y <b>Tiro</b>. En el móvil, en horizontal; en el ordenador, con teclado o mando.</p>
+        </section>
+
+        <section aria-labelledby="gameShotsTitle">
+          <div class="block-head"><h2 id="gameShotsTitle">Capturas</h2></div>
+          <div class="game-shots">
+            <figure><img src="img/juego/sprint.jpg" alt="Rótulo ¡SPRINT GANADO! en la piscina" width="960" height="540" loading="lazy"><figcaption>El sprint del principio</figcaption></figure>
+            <figure><img src="img/juego/tiro.jpg" alt="Un jugador entra solo hacia la portería con el rótulo ¡LIBRE!" width="960" height="540" loading="lazy"><figcaption>¡Libre! y a tirar</figcaption></figure>
+            <figure><img src="img/juego/gol.jpg" alt="Rótulo ¡GOOOL! con el balón dentro de la portería" width="960" height="540" loading="lazy"><figcaption>¡Gooool!</figcaption></figure>
+          </div>
+        </section>
+
+        <div class="game-final">
+          <p class="game-final-title">¿Qué haces ahí mirando? <span>¡Al agua!</span></p>
+          <a class="btn btn-play" href="https://wpiruna.github.io/iruna-stars/" data-jugar><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.6 7.5h8.8a4.8 4.8 0 0 1 4.7 5.8l-.7 3.4a2.2 2.2 0 0 1-3.7 1.1L14.3 15.4H9.7l-2.4 2.4a2.2 2.2 0 0 1-3.7-1.1l-.7-3.4a4.8 4.8 0 0 1 4.7-5.8z"/><path d="M7.7 10.2v3.6M5.9 12h3.6"/><circle cx="15.6" cy="11" r="1" fill="currentColor" stroke="none"/><circle cx="17.7" cy="13.1" r="1" fill="currentColor" stroke="none"/></svg> Jugar ahora</a>
+          <p class="muted">Se puede instalar como app desde el propio juego: Menú → Instalar y versión de PC.</p>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
@@ -226,6 +295,10 @@
     <a href="#estadisticas" data-nav="estadisticas">
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.3"/><path d="M3 19.5c.6-3.4 3-5.3 6-5.3s5.4 1.9 6 5.3"/><circle cx="17" cy="9" r="2.6"/><path d="M16 14.3c2.6 0 4.4 1.5 5 4.2"/></svg>
       <span class="lbl-long">Estadísticas</span><span class="lbl-short">Stats</span>
+    </a>
+    <a href="#jugar" data-nav="jugar" class="nav-play">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.6 7.5h8.8a4.8 4.8 0 0 1 4.7 5.8l-.7 3.4a2.2 2.2 0 0 1-3.7 1.1L14.3 15.4H9.7l-2.4 2.4a2.2 2.2 0 0 1-3.7-1.1l-.7-3.4a4.8 4.8 0 0 1 4.7-5.8z"/><path d="M7.7 10.2v3.6M5.9 12h3.6"/><circle cx="15.6" cy="11" r="1" fill="currentColor" stroke="none"/><circle cx="17.7" cy="13.1" r="1" fill="currentColor" stroke="none"/></svg>
+      <span>Jugar</span>
     </a>
   </nav>
 
@@ -258,7 +331,7 @@
       document.head.appendChild(gc);
     }
   </script>
-  <script src="data/datos.js?v=20261121-2"></script>
-  <script src="js/app.js?v=20261121-2"></script>
+  <script src="data/datos.js?v=20261121-3"></script>
+  <script src="js/app.js?v=20261121-3"></script>
 </body>
 </html>

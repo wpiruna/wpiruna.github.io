@@ -45,6 +45,11 @@ La cara de cada jugador está en `img/plantilla/<id>.svg`.
 En `clasificacion`, copia la tabla oficial **en orden de posición** y pon la fecha en `actualizada: "2026-10-12"`.
 Ids de los equipos: `iruna, sestao, lauro, cdb, lautada, np, askartza, larraina, leioa, urgara, donosti, urbatb`.
 
+### Sección «Jugar» (el videojuego)
+Es el botón del mando del menú. Está escrita en `index.html` (bloque `<!-- JUGAR -->`):
+el enlace al juego (https://wpiruna.github.io/iruna-stars/), el anuncio (`video/anuncio-iruna-stars.mp4`
+con su portada `.jpg`) y las capturas (`img/juego/`).
+
 ## Dónde está publicada
 En **https://wpiruna.github.io** (GitHub Pages, repositorio `wpiruna/wpiruna.github.io`).
 

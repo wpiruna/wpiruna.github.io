@@ -644,6 +644,10 @@
   vDlg.addEventListener("click", (e) => { if (e.target === vDlg) vDlg.close(); });
   vDlg.addEventListener("close", () => vPlayer.pause());
 
+  // El anuncio del juego (sección Jugar): se cuenta la primera vez que alguien lo pone.
+  const adVideo = $("#adVideo");
+  if (adVideo) adVideo.addEventListener("play", () => contar("video-anuncio-juego", "Vídeo «Anuncio del juego»", true), { once: true });
+
   /* ---------- Calendario .ics ---------- */
   function icsEvent(p) {
     const pad = (n) => String(n).padStart(2, "0");
@@ -702,15 +706,18 @@
   }
   const gcScript = document.getElementById("goatcounter");
   if (gcScript) gcScript.addEventListener("load", enviar);
-  const NOMBRE_VISTA = { inicio: "Inicio", calendario: "Calendario", jornadas: "Jornadas", clasificacion: "Clasificación", estadisticas: "Estadísticas" };
+  const NOMBRE_VISTA = { inicio: "Inicio", calendario: "Calendario", jornadas: "Jornadas", clasificacion: "Clasificación", estadisticas: "Estadísticas", jugar: "Jugar" };
   let ultimaContada = null;
 
   /* ---------- Router ---------- */
-  const VIEWS = ["inicio", "calendario", "jornadas", "clasificacion", "estadisticas"];
+  const VIEWS = ["inicio", "calendario", "jornadas", "clasificacion", "estadisticas", "jugar"];
   let currentView = "inicio";
   const rendered = {};
   function showView(v) {
     currentView = v;
+    // El anuncio del juego no sigue sonando al cambiar de sección.
+    const ad = $("#adVideo");
+    if (ad && v !== "jugar" && !ad.paused) ad.pause();
     $$("[data-view]").forEach((s) => (s.hidden = s.dataset.view !== v));
     $$("[data-nav]").forEach((a) => (a.dataset.nav === v ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current")));
     if (!rendered[v]) {
@@ -748,6 +755,7 @@
     const m = e.target.closest("[data-match]");
     if (m && !e.target.closest("a")) { location.hash = "partido-" + m.dataset.match; return; }
     if (e.target.closest("[data-video]")) { abrirVideo(); return; }
+    if (e.target.closest("[data-jugar]")) contar("jugar-boton", "Botón «Jugar ahora»", true);
     const ics = e.target.closest("[data-ics]");
     if (ics) { const p = byId[ics.dataset.ics]; downloadIcs([p], `partido-${p.fecha}.ics`); return; }
     const sh = e.target.closest("[data-share]");
