@@ -294,7 +294,7 @@ window.DATOS = {
       { local: "lautada", visitante: "urbatb",  lugar: "Complejo Deportivo Mendizorrotza", fecha: "2026-11-15", hora: "12:30", resultado: { local: 4, visitante: 13 } }
     ] },
     { n: 7, fecha: "2026-11-21", partidos: [
-      { local: "sestao",  visitante: "lautada", lugar: "Polideportivo Las Llanas", hora: "20:15", resultado: null },
+      { local: "sestao",  visitante: "lautada", lugar: "Polideportivo Las Llanas", hora: "20:15", resultado: { local: 18, visitante: 11 } },
       { id: "p07" },
       { local: "lauro",   visitante: "cdb",     lugar: "Behekosoloa Kiroldegia", hora: "18:20", resultado: { local: 11, visitante: 10 } },
       { local: "leioa",   visitante: "urgara",  lugar: "Sakoneta Kiroldegia", hora: "13:25", resultado: { local: 22, visitante: 8 } },
@@ -428,19 +428,19 @@ window.DATOS = {
    * Ordena las filas por posición. pj, g, e, p, gf, gc, pts.
    */
   clasificacion: {
-    actualizada: "2026-11-21", // p. ej. "2026-10-12"
+    actualizada: "2026-11-22", // p. ej. "2026-10-12"
     filas: [
-      { equipo: "np",       pj: 7, g: 6, e: 0, p: 1, gf: 131, gc: 69, pts: 18 },
       { equipo: "askartza", pj: 7, g: 6, e: 0, p: 1, gf: 100, gc: 51, pts: 18 },
+      { equipo: "np",       pj: 7, g: 6, e: 0, p: 1, gf: 131, gc: 69, pts: 18 },
       { equipo: "urbatb",   pj: 7, g: 6, e: 0, p: 1, gf: 87, gc: 63, pts: 18 },
-      { equipo: "donosti",  pj: 7, g: 5, e: 0, p: 2, gf: 90, gc: 57, pts: 15 },
       { equipo: "iruna",    pj: 8, g: 5, e: 0, p: 3, gf: 120, gc: 96, pts: 15 },
       { equipo: "leioa",    pj: 8, g: 5, e: 0, p: 3, gf: 128, gc: 106, pts: 15 },
-      { equipo: "sestao",   pj: 6, g: 3, e: 0, p: 3, gf: 86, gc: 66, pts: 9 },
+      { equipo: "donosti",  pj: 7, g: 5, e: 0, p: 2, gf: 90, gc: 57, pts: 15 },
+      { equipo: "sestao",   pj: 7, g: 4, e: 0, p: 3, gf: 104, gc: 77, pts: 12 },
       { equipo: "lauro",    pj: 7, g: 3, e: 0, p: 4, gf: 79, gc: 86, pts: 9 },
       { equipo: "larraina", pj: 7, g: 3, e: 0, p: 4, gf: 77, gc: 106, pts: 9 },
-      { equipo: "lautada",  pj: 6, g: 0, e: 0, p: 6, gf: 43, gc: 95, pts: 0 },
       { equipo: "cdb",      pj: 7, g: 0, e: 0, p: 7, gf: 60, gc: 118, pts: 0 },
+      { equipo: "lautada",  pj: 7, g: 0, e: 0, p: 7, gf: 54, gc: 113, pts: 0 },
       { equipo: "urgara",   pj: 7, g: 0, e: 0, p: 7, gf: 54, gc: 142, pts: 0 }
     ]
   }
