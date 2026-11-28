@@ -303,7 +303,7 @@ window.DATOS = {
     ] },
     { n: 8, fecha: "2026-11-28", partidos: [
       { local: "askartza", visitante: "urbatb",  lugar: "Claret Askartza Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: null },
-      { local: "larraina", visitante: "donosti", lugar: "C.D. Larraina", hora: "16:30", resultado: null },
+      { local: "larraina", visitante: "donosti", lugar: "C.D. Larraina", hora: "16:30", resultado: { local: 7, visitante: 16 } },
       { local: "urgara",  visitante: "cdb",     lugar: "Azken Portu Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: null },
       { local: "np",      visitante: "sestao",  lugar: "P.M. Muelle de Txurruka", hora: "19:00", resultado: null },
       { local: "lautada", visitante: "lauro",   lugar: "Complejo Deportivo Mendizorrotza", fecha: "2027-03-06", hora: null, resultado: null },
