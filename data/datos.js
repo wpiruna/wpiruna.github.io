@@ -305,7 +305,7 @@ window.DATOS = {
       { local: "askartza", visitante: "urbatb",  lugar: "Claret Askartza Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: null },
       { local: "larraina", visitante: "donosti", lugar: "C.D. Larraina", hora: "16:30", resultado: { local: 7, visitante: 16 } },
       { local: "urgara",  visitante: "cdb",     lugar: "Azken Portu Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: null },
-      { local: "np",      visitante: "sestao",  lugar: "P.M. Muelle de Txurruka", hora: "19:00", resultado: null },
+      { local: "np",      visitante: "sestao",  lugar: "P.M. Muelle de Txurruka", hora: "19:00", resultado: { local: 23, visitante: 5 } },
       { local: "lautada", visitante: "lauro",   lugar: "Complejo Deportivo Mendizorrotza", fecha: "2027-03-06", hora: null, resultado: null },
       { id: "p08" }
     ] },
@@ -392,7 +392,7 @@ window.DATOS = {
     { n: 19, fecha: "2027-03-06", partidos: [
       { local: "cdb",     visitante: "urgara",  lugar: "Club Deportivo Bilbao", hora: null, resultado: null },
       { local: "sestao",  visitante: "np",      lugar: "Polideportivo Las Llanas", hora: null, resultado: null },
-      { local: "lauro",   visitante: "lautada", lugar: "Behekosoloa Kiroldegia", fecha: "2026-11-28", hora: "18:15", resultado: null },
+      { local: "lauro",   visitante: "lautada", lugar: "Behekosoloa Kiroldegia", fecha: "2026-11-28", hora: "18:15", resultado: { local: 10, visitante: 9 } },
       { local: "urbatb",  visitante: "askartza", lugar: "Orbea Kiroldegia", hora: null, resultado: null },
       { local: "donosti", visitante: "larraina", lugar: "Altza Kiroldegia", hora: null, resultado: null },
       { id: "p19" }
@@ -428,19 +428,19 @@ window.DATOS = {
    * Ordena las filas por posición. pj, g, e, p, gf, gc, pts.
    */
   clasificacion: {
-    actualizada: "2026-11-22", // p. ej. "2026-10-12"
+    actualizada: "2026-11-28", // p. ej. "2026-10-12"
     filas: [
+      { equipo: "np",       pj: 8, g: 7, e: 0, p: 1, gf: 154, gc: 74, pts: 21 },
       { equipo: "askartza", pj: 7, g: 6, e: 0, p: 1, gf: 100, gc: 51, pts: 18 },
-      { equipo: "np",       pj: 7, g: 6, e: 0, p: 1, gf: 131, gc: 69, pts: 18 },
       { equipo: "urbatb",   pj: 7, g: 6, e: 0, p: 1, gf: 87, gc: 63, pts: 18 },
       { equipo: "iruna",    pj: 8, g: 5, e: 0, p: 3, gf: 120, gc: 96, pts: 15 },
       { equipo: "leioa",    pj: 8, g: 5, e: 0, p: 3, gf: 128, gc: 106, pts: 15 },
       { equipo: "donosti",  pj: 7, g: 5, e: 0, p: 2, gf: 90, gc: 57, pts: 15 },
-      { equipo: "sestao",   pj: 7, g: 4, e: 0, p: 3, gf: 104, gc: 77, pts: 12 },
-      { equipo: "lauro",    pj: 7, g: 3, e: 0, p: 4, gf: 79, gc: 86, pts: 9 },
+      { equipo: "sestao",   pj: 8, g: 4, e: 0, p: 4, gf: 109, gc: 100, pts: 12 },
+      { equipo: "lauro",    pj: 8, g: 4, e: 0, p: 4, gf: 89, gc: 95, pts: 12 },
       { equipo: "larraina", pj: 7, g: 3, e: 0, p: 4, gf: 77, gc: 106, pts: 9 },
       { equipo: "cdb",      pj: 7, g: 0, e: 0, p: 7, gf: 60, gc: 118, pts: 0 },
-      { equipo: "lautada",  pj: 7, g: 0, e: 0, p: 7, gf: 54, gc: 113, pts: 0 },
+      { equipo: "lautada",  pj: 8, g: 0, e: 0, p: 8, gf: 63, gc: 123, pts: 0 },
       { equipo: "urgara",   pj: 7, g: 0, e: 0, p: 7, gf: 54, gc: 142, pts: 0 }
     ]
   }
