@@ -304,7 +304,7 @@ window.DATOS = {
     { n: 8, fecha: "2026-11-28", partidos: [
       { local: "askartza", visitante: "urbatb",  lugar: "Claret Askartza Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: null },
       { local: "larraina", visitante: "donosti", lugar: "C.D. Larraina", hora: "16:30", resultado: { local: 7, visitante: 16 } },
-      { local: "urgara",  visitante: "cdb",     lugar: "Azken Portu Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: null },
+      { local: "urgara",  visitante: "cdb",     lugar: "Azken Portu Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: { local: 7, visitante: 17 } },
       { local: "np",      visitante: "sestao",  lugar: "P.M. Muelle de Txurruka", hora: "19:00", resultado: { local: 23, visitante: 5 } },
       { local: "lautada", visitante: "lauro",   lugar: "Complejo Deportivo Mendizorrotza", fecha: "2027-03-06", hora: null, resultado: null },
       { id: "p08" }
@@ -428,7 +428,7 @@ window.DATOS = {
    * Ordena las filas por posición. pj, g, e, p, gf, gc, pts.
    */
   clasificacion: {
-    actualizada: "2026-11-28", // p. ej. "2026-10-12"
+    actualizada: "2026-11-29", // p. ej. "2026-10-12"
     filas: [
       { equipo: "np",       pj: 8, g: 7, e: 0, p: 1, gf: 154, gc: 74, pts: 21 },
       { equipo: "askartza", pj: 7, g: 6, e: 0, p: 1, gf: 100, gc: 51, pts: 18 },
@@ -439,9 +439,9 @@ window.DATOS = {
       { equipo: "sestao",   pj: 8, g: 4, e: 0, p: 4, gf: 109, gc: 100, pts: 12 },
       { equipo: "lauro",    pj: 8, g: 4, e: 0, p: 4, gf: 89, gc: 95, pts: 12 },
       { equipo: "larraina", pj: 7, g: 3, e: 0, p: 4, gf: 77, gc: 106, pts: 9 },
-      { equipo: "cdb",      pj: 7, g: 0, e: 0, p: 7, gf: 60, gc: 118, pts: 0 },
+      { equipo: "cdb",      pj: 8, g: 1, e: 0, p: 7, gf: 77, gc: 125, pts: 3 },
       { equipo: "lautada",  pj: 8, g: 0, e: 0, p: 8, gf: 63, gc: 123, pts: 0 },
-      { equipo: "urgara",   pj: 7, g: 0, e: 0, p: 7, gf: 54, gc: 142, pts: 0 }
+      { equipo: "urgara",   pj: 8, g: 0, e: 0, p: 8, gf: 61, gc: 159, pts: 0 }
     ]
   }
 };
