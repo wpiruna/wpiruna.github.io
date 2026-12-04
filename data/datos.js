@@ -302,7 +302,7 @@ window.DATOS = {
       { local: "donosti", visitante: "askartza", lugar: "Altza Kiroldegia", hora: "14:45", resultado: { local: 12, visitante: 9 } }
     ] },
     { n: 8, fecha: "2026-11-28", partidos: [
-      { local: "askartza", visitante: "urbatb",  lugar: "Claret Askartza Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: null },
+      { local: "askartza", visitante: "urbatb",  lugar: "Claret Askartza Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: { local: 10, visitante: 9 } },
       { local: "larraina", visitante: "donosti", lugar: "C.D. Larraina", hora: "16:30", resultado: { local: 7, visitante: 16 } },
       { local: "urgara",  visitante: "cdb",     lugar: "Azken Portu Kiroldegia", fecha: "2026-11-29", hora: "10:00", resultado: { local: 7, visitante: 17 } },
       { local: "np",      visitante: "sestao",  lugar: "P.M. Muelle de Txurruka", hora: "19:00", resultado: { local: 23, visitante: 5 } },
@@ -428,17 +428,17 @@ window.DATOS = {
    * Ordena las filas por posición. pj, g, e, p, gf, gc, pts.
    */
   clasificacion: {
-    actualizada: "2026-11-29", // p. ej. "2026-10-12"
+    actualizada: "2026-12-04", // p. ej. "2026-10-12"
     filas: [
+      { equipo: "askartza", pj: 8, g: 7, e: 0, p: 1, gf: 110, gc: 60, pts: 21 },
       { equipo: "np",       pj: 8, g: 7, e: 0, p: 1, gf: 154, gc: 74, pts: 21 },
-      { equipo: "askartza", pj: 7, g: 6, e: 0, p: 1, gf: 100, gc: 51, pts: 18 },
-      { equipo: "urbatb",   pj: 7, g: 6, e: 0, p: 1, gf: 87, gc: 63, pts: 18 },
+      { equipo: "urbatb",   pj: 8, g: 6, e: 0, p: 2, gf: 96, gc: 73, pts: 18 },
+      { equipo: "donosti",  pj: 8, g: 6, e: 0, p: 2, gf: 106, gc: 64, pts: 18 },
       { equipo: "iruna",    pj: 8, g: 5, e: 0, p: 3, gf: 120, gc: 96, pts: 15 },
       { equipo: "leioa",    pj: 8, g: 5, e: 0, p: 3, gf: 128, gc: 106, pts: 15 },
-      { equipo: "donosti",  pj: 7, g: 5, e: 0, p: 2, gf: 90, gc: 57, pts: 15 },
       { equipo: "sestao",   pj: 8, g: 4, e: 0, p: 4, gf: 109, gc: 100, pts: 12 },
       { equipo: "lauro",    pj: 8, g: 4, e: 0, p: 4, gf: 89, gc: 95, pts: 12 },
-      { equipo: "larraina", pj: 7, g: 3, e: 0, p: 4, gf: 77, gc: 106, pts: 9 },
+      { equipo: "larraina", pj: 8, g: 3, e: 0, p: 5, gf: 84, gc: 122, pts: 9 },
       { equipo: "cdb",      pj: 8, g: 1, e: 0, p: 7, gf: 77, gc: 125, pts: 3 },
       { equipo: "lautada",  pj: 8, g: 0, e: 0, p: 8, gf: 63, gc: 123, pts: 0 },
       { equipo: "urgara",   pj: 8, g: 0, e: 0, p: 8, gf: 61, gc: 159, pts: 0 }
