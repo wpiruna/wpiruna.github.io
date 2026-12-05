@@ -314,8 +314,8 @@ window.DATOS = {
       { local: "sestao",  visitante: "askartza", lugar: "Polideportivo Las Llanas", fecha: "2027-01-10", hora: "12:00", resultado: null },
       { local: "cdb",     visitante: "lautada", lugar: "Club Deportivo Bilbao", fecha: "2026-12-04", hora: "21:00", resultado: { local: 12, visitante: 11 } },
       { local: "lauro",   visitante: "np",      lugar: "Behekosoloa Kiroldegia", fecha: "2026-12-04", hora: "20:15", resultado: { local: 14, visitante: 26 } },
-      { local: "urbatb",  visitante: "larraina", lugar: "Orbea Kiroldegia", hora: "14:45", resultado: null },
-      { local: "donosti", visitante: "leioa",   lugar: "Altza Kiroldegia", hora: "19:45", resultado: null }
+      { local: "urbatb",  visitante: "larraina", lugar: "Orbea Kiroldegia", hora: "14:45", resultado: { local: 21, visitante: 5 } },
+      { local: "donosti", visitante: "leioa",   lugar: "Altza Kiroldegia", hora: "19:45", resultado: { local: 11, visitante: 7 } }
     ] },
     { n: 10, fecha: "2026-12-12", partidos: [
       { id: "p10" },
@@ -428,17 +428,17 @@ window.DATOS = {
    * Ordena las filas por posición. pj, g, e, p, gf, gc, pts.
    */
   clasificacion: {
-    actualizada: "2026-12-04", // p. ej. "2026-10-12"
+    actualizada: "2026-12-05", // p. ej. "2026-10-12"
     filas: [
       { equipo: "np",       pj: 9, g: 8, e: 0, p: 1, gf: 180, gc: 88, pts: 24 },
+      { equipo: "urbatb",   pj: 9, g: 7, e: 0, p: 2, gf: 117, gc: 78, pts: 21 },
+      { equipo: "donosti",  pj: 9, g: 7, e: 0, p: 2, gf: 117, gc: 71, pts: 21 },
       { equipo: "askartza", pj: 8, g: 7, e: 0, p: 1, gf: 110, gc: 60, pts: 21 },
-      { equipo: "urbatb",   pj: 8, g: 6, e: 0, p: 2, gf: 96, gc: 73, pts: 18 },
-      { equipo: "donosti",  pj: 8, g: 6, e: 0, p: 2, gf: 106, gc: 64, pts: 18 },
       { equipo: "iruna",    pj: 8, g: 5, e: 0, p: 3, gf: 120, gc: 96, pts: 15 },
-      { equipo: "leioa",    pj: 8, g: 5, e: 0, p: 3, gf: 128, gc: 106, pts: 15 },
+      { equipo: "leioa",    pj: 9, g: 5, e: 0, p: 4, gf: 135, gc: 117, pts: 15 },
       { equipo: "sestao",   pj: 8, g: 4, e: 0, p: 4, gf: 109, gc: 100, pts: 12 },
       { equipo: "lauro",    pj: 9, g: 4, e: 0, p: 5, gf: 103, gc: 121, pts: 12 },
-      { equipo: "larraina", pj: 8, g: 3, e: 0, p: 5, gf: 84, gc: 122, pts: 9 },
+      { equipo: "larraina", pj: 9, g: 3, e: 0, p: 6, gf: 89, gc: 143, pts: 9 },
       { equipo: "cdb",      pj: 9, g: 2, e: 0, p: 7, gf: 89, gc: 136, pts: 6 },
       { equipo: "lautada",  pj: 9, g: 0, e: 0, p: 9, gf: 74, gc: 135, pts: 0 },
       { equipo: "urgara",   pj: 8, g: 0, e: 0, p: 8, gf: 61, gc: 159, pts: 0 }
