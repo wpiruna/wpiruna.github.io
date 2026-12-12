@@ -206,7 +206,8 @@ window.DATOS = {
       nota: "Aplazado del 6 de diciembre.",
       cartel: { foto: "img/carteles/j03-manzanos.jpg", encuadre: "50% 30%", lema: "No seáis manzanos\ny no os confiéis" } },
     { id: "p10", fecha: "2026-12-13", hora: "11:00", local: "iruna",    visitante: "donosti",  piscina: "UPNA", resultado: null,
-      cartel: { foto: "img/carteles/j10.jpg", encuadre: "55% 40%" } },
+      cartel: { foto: "img/carteles/j10.jpg", encuadre: "55% 40%" },
+      convocatoria: "img/convocatorias/j10-donosti.jpg" },
     { id: "p11", fecha: "2027-02-12", hora: "21:15", local: "urbatb",   visitante: "iruna",    piscina: "Orbea Kiroldegia", resultado: null },
 
     // ---------- 2ª VUELTA ----------
