@@ -320,7 +320,7 @@ window.DATOS = {
     ] },
     { n: 10, fecha: "2026-12-12", partidos: [
       { id: "p10" },
-      { local: "askartza", visitante: "lauro",   lugar: "Claret Askartza Kiroldegia", hora: "17:45", resultado: null },
+      { local: "askartza", visitante: "lauro",   lugar: "Claret Askartza Kiroldegia", hora: "17:45", resultado: { local: 17, visitante: 12 } },
       { local: "larraina", visitante: "sestao",  lugar: "C.D. Larraina", hora: "13:45", resultado: { local: 10, visitante: 12 } },
       { local: "urgara",  visitante: "lautada", lugar: "Azken Portu Kiroldegia", fecha: "2026-12-13", hora: "12:00", resultado: null },
       { local: "np",      visitante: "cdb",     lugar: "P.M. Muelle de Txurruka", fecha: "2026-12-13", hora: "12:30", resultado: null },
@@ -431,14 +431,14 @@ window.DATOS = {
   clasificacion: {
     actualizada: "2026-12-12", // p. ej. "2026-10-12"
     filas: [
+      { equipo: "askartza", pj: 9, g: 8, e: 0, p: 1, gf: 127, gc: 72, pts: 24 },
       { equipo: "np",       pj: 9, g: 8, e: 0, p: 1, gf: 180, gc: 88, pts: 24 },
       { equipo: "urbatb",   pj: 10, g: 8, e: 0, p: 2, gf: 130, gc: 89, pts: 24 },
       { equipo: "donosti",  pj: 9, g: 7, e: 0, p: 2, gf: 117, gc: 71, pts: 21 },
-      { equipo: "askartza", pj: 8, g: 7, e: 0, p: 1, gf: 110, gc: 60, pts: 21 },
       { equipo: "iruna",    pj: 8, g: 5, e: 0, p: 3, gf: 120, gc: 96, pts: 15 },
       { equipo: "leioa",    pj: 10, g: 5, e: 0, p: 5, gf: 146, gc: 130, pts: 15 },
       { equipo: "sestao",   pj: 9, g: 5, e: 0, p: 4, gf: 121, gc: 110, pts: 15 },
-      { equipo: "lauro",    pj: 9, g: 4, e: 0, p: 5, gf: 103, gc: 121, pts: 12 },
+      { equipo: "lauro",    pj: 10, g: 4, e: 0, p: 6, gf: 115, gc: 138, pts: 12 },
       { equipo: "larraina", pj: 10, g: 3, e: 0, p: 7, gf: 99, gc: 155, pts: 9 },
       { equipo: "cdb",      pj: 9, g: 2, e: 0, p: 7, gf: 89, gc: 136, pts: 6 },
       { equipo: "lautada",  pj: 9, g: 0, e: 0, p: 9, gf: 74, gc: 135, pts: 0 },
