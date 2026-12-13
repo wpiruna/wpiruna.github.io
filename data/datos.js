@@ -75,26 +75,26 @@ window.DATOS = {
    * Cara de cada jugador: img/plantilla/<id>.svg (cabezones de los Iruña Toons).
    */
   plantilla: [
-    { id: "larry",    apodo: "Larry",    portero: true, pj: 6, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0 },
-    { id: "angel",    apodo: "Ángel",    pj: 7, goles: 6, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 1, manzanadasExtra: 1 },
-    { id: "beor",     apodo: "Beor",     pj: 8, goles: 9, penMarcados: 0, penFallados: 0, penCometidos: 4, rojas: 0 },
-    { id: "juli2",    apodo: "Juli II",  pj: 4, goles: 8, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
-    { id: "aritz",    apodo: "Aritz",    pj: 3, goles: 2, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0 },
-    { id: "iker",     apodo: "Iker",     pj: 8, goles: 8, penMarcados: 3, penFallados: 0, penCometidos: 1, rojas: 0, manzanadasExtra: 1 },
+    { id: "larry",    apodo: "Larry",    portero: true, pj: 7, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0 },
+    { id: "angel",    apodo: "Ángel",    pj: 8, goles: 6, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 1, manzanadasExtra: 1 },
+    { id: "beor",     apodo: "Beor",     pj: 9, goles: 9, penMarcados: 0, penFallados: 0, penCometidos: 5, rojas: 0 },
+    { id: "juli2",    apodo: "Juli II",  pj: 5, goles: 10, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
+    { id: "aritz",    apodo: "Aritz",    pj: 4, goles: 2, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0 },
+    { id: "iker",     apodo: "Iker",     pj: 9, goles: 8, penMarcados: 3, penFallados: 0, penCometidos: 1, rojas: 0, manzanadasExtra: 1 },
     { id: "tainta",   apodo: "Tainta",   pj: 7, goles: 14, penMarcados: 0, penFallados: 2, penCometidos: 2, rojas: 0, manzanadasExtra: 1 },
-    { id: "iglesias", apodo: "Iglesias", pj: 7, goles: 10, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
-    { id: "eguilaz",  apodo: "Eguilaz",  pj: 4, goles: 8, penMarcados: 1, penFallados: 0, penCometidos: 0, rojas: 1 },
-    { id: "julen",    apodo: "Julen",    pj: 6, goles: 26, penMarcados: 2, penFallados: 1, penCometidos: 1, rojas: 0, manzanadasExtra: 3 },
+    { id: "iglesias", apodo: "Iglesias", pj: 8, goles: 10, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
+    { id: "eguilaz",  apodo: "Eguilaz",  pj: 5, goles: 9, penMarcados: 1, penFallados: 0, penCometidos: 0, rojas: 1 },
+    { id: "julen",    apodo: "Julen",    pj: 7, goles: 30, penMarcados: 3, penFallados: 1, penCometidos: 1, rojas: 1, manzanadasExtra: 3 },
     { id: "reclu",    apodo: "Reclu",    pj: 4, goles: 1, penMarcados: 1, penFallados: 0, penCometidos: 0, rojas: 0, manzanadasExtra: 1 },
-    { id: "rafa",     apodo: "Rafa",     pj: 7, goles: 4, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0, manzanadasExtra: 2 },
+    { id: "rafa",     apodo: "Rafa",     pj: 8, goles: 4, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 1, manzanadasExtra: 2 },
     { id: "juli1",    apodo: "Juli I",   pj: 7, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0, manzanadasExtra: 3 },
     { id: "bartu",    apodo: "Bartu",    pj: 1, goles: 1, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
-    { id: "labairu",  apodo: "Labairu",  pj: 6, goles: 7, penMarcados: 0, penFallados: 0, penCometidos: 2, rojas: 0 },
-    { id: "borja",    apodo: "Borja",    pj: 7, goles: 13, penMarcados: 1, penFallados: 0, penCometidos: 6, rojas: 0 },
+    { id: "labairu",  apodo: "Labairu",  pj: 7, goles: 8, penMarcados: 0, penFallados: 0, penCometidos: 2, rojas: 0 },
+    { id: "borja",    apodo: "Borja",    pj: 8, goles: 15, penMarcados: 1, penFallados: 0, penCometidos: 6, rojas: 0 },
     { id: "murua",    apodo: "Murua",    pj: 5, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 2, rojas: 0, manzanadasExtra: 1 },
     { id: "txema",    apodo: "Txema",    pj: 0, goles: 0, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0 },
     { id: "echandi",  apodo: "Echandi",  pj: 4, goles: 2, penMarcados: 1, penFallados: 0, penCometidos: 0, rojas: 0 },
-    { id: "olabe",    apodo: "Olabe",    pj: 4, goles: 1, penMarcados: 0, penFallados: 0, penCometidos: 0, rojas: 0, manzanadasExtra: 3 }
+    { id: "olabe",    apodo: "Olabe",    pj: 5, goles: 1, penMarcados: 0, penFallados: 0, penCometidos: 1, rojas: 0, manzanadasExtra: 3 }
   ],
 
   piscinas: {
@@ -205,7 +205,14 @@ window.DATOS = {
     { id: "p09", fecha: "2027-01-30", hora: "16:00", local: "iruna",    visitante: "urgara",   piscina: "UPNA", resultado: null,
       nota: "Aplazado del 6 de diciembre.",
       cartel: { foto: "img/carteles/j03-manzanos.jpg", encuadre: "50% 30%", lema: "No seáis manzanos\ny no os confiéis" } },
-    { id: "p10", fecha: "2026-12-13", hora: "11:00", local: "iruna",    visitante: "donosti",  piscina: "UPNA", resultado: null,
+    { id: "p10", fecha: "2026-12-13", hora: "11:00", local: "iruna",    visitante: "donosti",  piscina: "UPNA",
+      resultado: { local: 10, visitante: 11 },
+      parciales: [[5,3],[0,3],[4,2],[1,3]],
+      goleadores: [
+        { nombre: "Julen", goles: 4 }, { nombre: "Borja", goles: 2 }, { nombre: "Juli II", goles: 2 },
+        { nombre: "Eguilaz", goles: 1 }, { nombre: "Labairu", goles: 1 }
+      ],
+      stats: "https://clupik.pro/es/tournament/1343463/match/145658110/results",
       cartel: { foto: "img/carteles/j10.jpg", encuadre: "55% 40%" },
       convocatoria: "img/convocatorias/j10-donosti.jpg" },
     { id: "p11", fecha: "2027-02-12", hora: "21:15", local: "urbatb",   visitante: "iruna",    piscina: "Orbea Kiroldegia", resultado: null },
@@ -322,8 +329,8 @@ window.DATOS = {
       { id: "p10" },
       { local: "askartza", visitante: "lauro",   lugar: "Claret Askartza Kiroldegia", hora: "17:45", resultado: { local: 17, visitante: 12 } },
       { local: "larraina", visitante: "sestao",  lugar: "C.D. Larraina", hora: "13:45", resultado: { local: 10, visitante: 12 } },
-      { local: "urgara",  visitante: "lautada", lugar: "Azken Portu Kiroldegia", fecha: "2026-12-13", hora: "12:00", resultado: null },
-      { local: "np",      visitante: "cdb",     lugar: "P.M. Muelle de Txurruka", fecha: "2026-12-13", hora: "12:30", resultado: null },
+      { local: "urgara",  visitante: "lautada", lugar: "Azken Portu Kiroldegia", fecha: "2026-12-13", hora: "12:00", resultado: { local: 13, visitante: 20 } },
+      { local: "np",      visitante: "cdb",     lugar: "P.M. Muelle de Txurruka", fecha: "2026-12-13", hora: "12:30", resultado: { local: 23, visitante: 3 } },
       { local: "leioa",   visitante: "urbatb",  lugar: "Sakoneta Kiroldegia", hora: "13:25", resultado: { local: 11, visitante: 13 } }
     ] },
     { n: 11, fecha: "2026-12-19", partidos: [
@@ -429,20 +436,20 @@ window.DATOS = {
    * Ordena las filas por posición. pj, g, e, p, gf, gc, pts.
    */
   clasificacion: {
-    actualizada: "2026-12-12", // p. ej. "2026-10-12"
+    actualizada: "2026-12-13", // p. ej. "2026-10-12"
     filas: [
-      { equipo: "askartza", pj: 9, g: 8, e: 0, p: 1, gf: 127, gc: 72, pts: 24 },
-      { equipo: "np",       pj: 9, g: 8, e: 0, p: 1, gf: 180, gc: 88, pts: 24 },
+      { equipo: "np",       pj: 10, g: 9, e: 0, p: 1, gf: 203, gc: 91, pts: 27 },
       { equipo: "urbatb",   pj: 10, g: 8, e: 0, p: 2, gf: 130, gc: 89, pts: 24 },
-      { equipo: "donosti",  pj: 9, g: 7, e: 0, p: 2, gf: 117, gc: 71, pts: 21 },
-      { equipo: "iruna",    pj: 8, g: 5, e: 0, p: 3, gf: 120, gc: 96, pts: 15 },
+      { equipo: "donosti",  pj: 10, g: 8, e: 0, p: 2, gf: 128, gc: 81, pts: 24 },
+      { equipo: "askartza", pj: 9, g: 8, e: 0, p: 1, gf: 127, gc: 72, pts: 24 },
+      { equipo: "iruna",    pj: 9, g: 5, e: 0, p: 4, gf: 130, gc: 107, pts: 15 },
       { equipo: "leioa",    pj: 10, g: 5, e: 0, p: 5, gf: 146, gc: 130, pts: 15 },
       { equipo: "sestao",   pj: 9, g: 5, e: 0, p: 4, gf: 121, gc: 110, pts: 15 },
       { equipo: "lauro",    pj: 10, g: 4, e: 0, p: 6, gf: 115, gc: 138, pts: 12 },
       { equipo: "larraina", pj: 10, g: 3, e: 0, p: 7, gf: 99, gc: 155, pts: 9 },
-      { equipo: "cdb",      pj: 9, g: 2, e: 0, p: 7, gf: 89, gc: 136, pts: 6 },
-      { equipo: "lautada",  pj: 9, g: 0, e: 0, p: 9, gf: 74, gc: 135, pts: 0 },
-      { equipo: "urgara",   pj: 8, g: 0, e: 0, p: 8, gf: 61, gc: 159, pts: 0 }
+      { equipo: "cdb",      pj: 10, g: 2, e: 0, p: 8, gf: 92, gc: 159, pts: 6 },
+      { equipo: "lautada",  pj: 10, g: 1, e: 0, p: 9, gf: 94, gc: 148, pts: 3 },
+      { equipo: "urgara",   pj: 9, g: 0, e: 0, p: 9, gf: 74, gc: 179, pts: 0 }
     ]
   }
 };
