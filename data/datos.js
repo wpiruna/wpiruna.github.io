@@ -337,7 +337,7 @@ window.DATOS = {
       { local: "sestao",  visitante: "leioa",   lugar: "Polideportivo Las Llanas", hora: "20:15", resultado: { local: 14, visitante: 17 } },
       { local: "cdb",     visitante: "askartza", lugar: "Club Deportivo Bilbao", hora: "15:30", resultado: { local: 10, visitante: 17 } },
       { local: "lauro",   visitante: "larraina", lugar: "Behekosoloa Kiroldegia", hora: "18:00", resultado: null },
-      { local: "lautada", visitante: "np",      lugar: "Complejo Deportivo Mendizorrotza", fecha: "2026-12-20", hora: "14:15", resultado: null },
+      { local: "lautada", visitante: "np",      lugar: "Complejo Deportivo Mendizorrotza", fecha: "2026-12-20", hora: "14:15", resultado: { local: 6, visitante: 25 } },
       { id: "p11" },
       { local: "donosti", visitante: "urgara",  lugar: "Altza Kiroldegia", hora: "16:00", resultado: { local: 18, visitante: 9 } }
     ] },
@@ -436,10 +436,10 @@ window.DATOS = {
    * Ordena las filas por posición. pj, g, e, p, gf, gc, pts.
    */
   clasificacion: {
-    actualizada: "2026-12-19", // p. ej. "2026-10-12"
+    actualizada: "2026-12-20", // p. ej. "2026-10-12"
     filas: [
+      { equipo: "np",       pj: 11, g: 10, e: 0, p: 1, gf: 228, gc: 97, pts: 30 },
       { equipo: "donosti",  pj: 11, g: 9, e: 0, p: 2, gf: 146, gc: 90, pts: 27 },
-      { equipo: "np",       pj: 10, g: 9, e: 0, p: 1, gf: 203, gc: 91, pts: 27 },
       { equipo: "askartza", pj: 10, g: 9, e: 0, p: 1, gf: 144, gc: 82, pts: 27 },
       { equipo: "urbatb",   pj: 10, g: 8, e: 0, p: 2, gf: 130, gc: 89, pts: 24 },
       { equipo: "leioa",    pj: 11, g: 6, e: 0, p: 5, gf: 163, gc: 144, pts: 18 },
@@ -448,7 +448,7 @@ window.DATOS = {
       { equipo: "lauro",    pj: 10, g: 4, e: 0, p: 6, gf: 115, gc: 138, pts: 12 },
       { equipo: "larraina", pj: 10, g: 3, e: 0, p: 7, gf: 99, gc: 155, pts: 9 },
       { equipo: "cdb",      pj: 11, g: 2, e: 0, p: 9, gf: 102, gc: 176, pts: 6 },
-      { equipo: "lautada",  pj: 10, g: 1, e: 0, p: 9, gf: 94, gc: 148, pts: 3 },
+      { equipo: "lautada",  pj: 11, g: 1, e: 0, p: 10, gf: 100, gc: 173, pts: 3 },
       { equipo: "urgara",   pj: 10, g: 0, e: 0, p: 10, gf: 83, gc: 197, pts: 0 }
     ]
   }
