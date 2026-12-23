@@ -346,7 +346,7 @@ window.DATOS = {
       { local: "cdb",     visitante: "larraina", lugar: "Club Deportivo Bilbao", hora: null, resultado: null },
       { local: "urgara",  visitante: "np",      lugar: "Azken Portu Kiroldegia", fecha: "2027-01-17", hora: "11:00", resultado: null },
       { local: "lauro",   visitante: "leioa",   lugar: "Behekosoloa Kiroldegia", hora: "18:00", resultado: null },
-      { local: "lautada", visitante: "askartza", lugar: "Complejo Deportivo Mendizorrotza", hora: null, resultado: null },
+      { local: "lautada", visitante: "askartza", lugar: "Complejo Deportivo Mendizorrotza", hora: "19:55", resultado: null },
       { local: "urbatb",  visitante: "donosti", lugar: "Orbea Kiroldegia", fecha: "2027-01-17", hora: "14:45", resultado: null }
     ] },
     { n: 13, fecha: "2027-01-23", partidos: [
