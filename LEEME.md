@@ -47,8 +47,8 @@ Ids de los equipos: `iruna, sestao, lauro, cdb, lautada, np, askartza, larraina,
 
 ### Sección «Jugar» (el videojuego)
 Es el botón del mando del menú. Está escrita en `index.html` (bloque `<!-- JUGAR -->`):
-el enlace al juego (https://wpiruna.github.io/iruna-stars/), el anuncio (`video/anuncio-iruna-stars.mp4`
-con su portada `.jpg`) y las capturas (`img/juego/`).
+el enlace al juego (https://wpiruna.github.io/iruna-stars-2/), el anuncio (`video/anuncio-iruna-stars-2.mp4`
+con su portada `.jpg`) y las capturas (`img/juego/`). Hasta el 25-12-2026 enseñaba el primer juego.
 
 ## Dónde está publicada
 En **https://wpiruna.github.io** (GitHub Pages, repositorio `wpiruna/wpiruna.github.io`).
